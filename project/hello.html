@@ -1,0 +1,22 @@
+import random
+computer=random.choice([1,0,-1])
+n=input("choose you option:")
+youstr={"s":1,"w":-1,"g":0}
+re={1:"snake",-1:"water",0:"Gun"}
+you=youstr[n]
+print(f"you choose {re[you]}\ncomputer choose {re[computer]}")
+if(you==computer):
+    print("draw")
+else:
+    if(computer==-1 and you==0):
+        print("loss")
+    elif(computer==1 and you==-1):
+        print("loss")
+    elif(computer==0 and you==1):
+        print("loss")
+    elif(computer==-1 and you==1):
+        print("win")
+    elif(computer==1 and you==0):
+        print("win")
+    elif(computer==0 and you==-1):
+        print("win")   
